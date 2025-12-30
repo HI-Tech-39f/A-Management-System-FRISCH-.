@@ -1,0 +1,11 @@
+
+
+
+A NEW TURN :-
+
+Selected items		Quantity 
+mangos				2			Rate=250
+guavas				2			Rate=260
+Total bill= 1020 Rs
+Including Discount of 20%
+Discounted Bill is 816 Rs

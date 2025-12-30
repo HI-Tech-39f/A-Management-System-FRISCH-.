@@ -1,0 +1,16 @@
+china apple,800
+pear,400
+oranges,250
+kiwi,500
+sweet potatos,150
+pomegranate,800
+grapes,800
+thailand imli,500
+china pears,600
+melons,150
+papaya,450
+musammi,250
+farooter,300
+dragon fruit,2500
+blueberry,350
+Banana,250

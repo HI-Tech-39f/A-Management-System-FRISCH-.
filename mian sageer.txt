@@ -1,0 +1,25 @@
+A NEW TURN :-
+banana    			200
+china apple			800
+pear      			400
+oranges   			250
+newzeland apples			1050
+kiwi      			1000
+sweet potatos			150
+pomegranate			700
+grapes    			800
+thailand imli			500
+pineapple 			500
+china pears			600
+guavas    			260
+melons    			300
+papaya    			450
+musammi   			200
+
+						Selected items 
+kiwi				1			Rate=1000
+banana				2			Rate=200
+musammi				3			Rate=200
+Total bill= 2000 Rs
+Including Discount of 0%
+Discounted Bill is 2000 Rs

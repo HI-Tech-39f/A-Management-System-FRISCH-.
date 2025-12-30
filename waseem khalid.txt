@@ -1,0 +1,7 @@
+A NEW TURN :-
+
+Selected items		Quantity 
+dragon fruit				3			Rate=2500
+Total bill= 7500 Rs
+Including Discount of 10%
+Discounted Bill is 6750 Rs

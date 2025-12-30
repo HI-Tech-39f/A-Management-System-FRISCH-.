@@ -1,0 +1,189 @@
+A NEW TURN :-
+
+						Selected items 
+grapes				2			Rate=800
+musammi				3			Rate=200
+pear				2			Rate=400
+guavas				2			Rate=260
+Total bill= 3520 Rs
+Including Discount of 0%
+Discounted Bill is 3520 Rs
+
+
+A NEW TURN :-
+
+						Selected items 
+banana				2			Rate=200
+oranges				3			Rate=250
+Total bill= 1150 Rs
+Including Discount of 0%
+Discounted Bill is 1150 Rs
+A NEW TURN :-
+
+						Selected items 
+guavas				2			Rate=260
+oranges				3			Rate=250
+newzeland apples				2			Rate=1050
+Total bill= 3370 Rs
+Including Discount of 0%
+Discounted Bill is 3370 Rs
+A NEW TURN :-
+
+						Selected items 
+grapes				2			Rate=800
+Total bill= 1600 Rs
+Including Discount of 0%
+Discounted Bill is 1600 Rs
+
+
+A NEW TURN :-
+
+Selected items					Quantity 
+melons				3			Rate=300
+pineapple				4			Rate=500
+Total bill= 2900 Rs
+Including Discount of 0%
+Discounted Bill is 2900 Rs
+
+
+A NEW TURN :-
+
+Selected items		Quantity 
+grapes				2			Rate=800
+Total bill= 1600 Rs
+Including Discount of 20%
+Discounted Bill is 1280 Rs
+
+
+A NEW TURN :-
+
+Selected items		Quantity 
+pineapple				6			Rate=500
+papaya				2			Rate=450
+Total bill= 3900 Rs
+Including Discount of 10%
+Discounted Bill is 3510 Rs
+
+
+A NEW TURN :-
+
+Selected items		Quantity 
+papaya				2			Rate=450
+guavas				1			Rate=260
+china pears				2			Rate=600
+Total bill= 2360 Rs
+Including Discount of 10%
+Discounted Bill is 2124 Rs
+
+
+A NEW TURN :-
+
+Selected items		Quantity 
+papaya				2			Rate=450
+newzeland apples				2			Rate=1050
+Total bill= 3000 Rs
+Including Discount of 30%
+Discounted Bill is 2100 Rs
+
+
+A NEW TURN :-
+
+Selected items		Quantity 
+banana				2			Rate=200
+Total bill= 400 Rs
+Including Discount of 30%
+Discounted Bill is 280 Rs
+
+
+A NEW TURN :-
+
+Selected items		Quantity 
+musammi juice				3			Rate=150
+Total bill= 450 Rs
+Including Discount of 30%
+Discounted Bill is 315 Rs
+
+
+A NEW TURN :-
+
+Selected items		Quantity 
+blueberry				0			Rate=450
+Total bill= 0 Rs
+Including Discount of 30%
+Discounted Bill is 0 Rs
+
+
+A NEW TURN :-
+
+Selected items		Quantity 
+farooter				2			Rate=250
+papaya				2			Rate=450
+Total bill= 1400 Rs
+Including Discount of 30%
+Discounted Bill is 980 Rs
+
+
+A NEW TURN :-
+
+Selected items		Quantity 
+mangos				4			Rate=300
+Total bill= 1200 Rs
+Including Discount of 0%
+Discounted Bill is 1200 Rs
+
+
+A NEW TURN :-
+
+Selected items		Quantity 
+Banana				2			Rate=250
+mangos				2			Rate=300
+farooter				2			Rate=300
+Total bill= 1700 Rs
+Including Discount of 0%
+Discounted Bill is 1700 Rs
+
+
+A NEW TURN :-
+
+Selected items		Quantity 
+mangos				3			Rate=300
+Total bill= 900 Rs
+Including Discount of 0%
+Discounted Bill is 900 Rs
+
+
+A NEW TURN :-
+
+Selected items		Quantity 
+Banana				2			Rate=250
+Total bill= 500 Rs
+Including Discount of 0%
+Discounted Bill is 500 Rs
+
+
+A NEW TURN :-
+
+Selected items		Quantity 
+grapes				2			Rate=800
+Total bill= 1600 Rs
+Including Discount of 0%
+Discounted Bill is 1600 Rs
+
+
+A NEW TURN :-
+
+Selected items		Quantity 
+mangos				2			Rate=300
+Total bill= 600 Rs
+Including Discount of 0%
+Discounted Bill is 600 Rs
+
+
+A NEW TURN :-
+
+Selected items		Quantity 
+mangos				2			Rate=300
+grapes				2			Rate=800
+Total bill= 2200 Rs
+Including Discount of 0%
+Discounted Bill is 2200 Rs

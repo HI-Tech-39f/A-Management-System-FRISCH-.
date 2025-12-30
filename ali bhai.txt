@@ -1,0 +1,14 @@
+
+
+
+A NEW TURN :-
+
+Selected items		Quantity 
+guavas				1			Rate=250
+apple				2			Rate=450
+papaya				1			Rate=450
+musammi				1			Rate=250
+banana				1			Rate=300
+Total bill= 2150 Rs
+Including Discount of 10%
+Discounted Bill is 1935 Rs
